@@ -16,6 +16,8 @@
 
 :small_blue_diamond: [Tecnologias utilizadas](#tecnologias-utilizadas)
 
+:small_blue_diamond: [Deploy da Aplicação](#deploy-da-aplicação)
+
 :small_blue_diamond: [Acesso ao projeto](#acesso-ao-projeto)
 
 :small_blue_diamond: [Abrir e rodar o projeto](#abrir-e-rodar-o-projeto)
@@ -54,6 +56,11 @@
   <a href=""><img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"></a>
   <a href=""><img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"></a>
 </p>
+
+
+## Deploy da Aplicação 
+
+🔗 Acesse online: [Jogo do Número Secreto](https://jogo-numero-secreto-hazel-alpha.vercel.app/)
 
 
 ## Acesso ao projeto
