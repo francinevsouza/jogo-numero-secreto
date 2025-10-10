@@ -16,11 +16,11 @@
 
 :small_blue_diamond: [Tecnologias utilizadas](#tecnologias-utilizadas)
 
-:small_blue_diamond: [Deploy da Aplicação](#deploy-da-aplicação)
-
 :small_blue_diamond: [Acesso ao projeto](#acesso-ao-projeto)
 
 :small_blue_diamond: [Abrir e rodar o projeto](#abrir-e-rodar-o-projeto)
+
+:small_blue_diamond: [Deploy da Aplicação](#deploy-da-aplicação)
 
 :small_blue_diamond: [Desenvolvedora](#desenvolvedora)
 
@@ -32,7 +32,7 @@
   A cada tentativa, o jogo informa se o número inserido é <b>maior</b> ou <b>menor</b> que o número secreto.  
   O objetivo é acertar com o menor número de tentativas possível! <br>
   Além disso, a aplicação conta com <b>interatividade por voz</b>, tornando a experiência mais envolvente e acessível. <br>
-  Este projeto foi desenvolvido como parte dos meus estudos em <strong>Lógica de Programação</strong> da Alura.
+  Este projeto foi desenvolvido como parte dos meus estudos em <strong>Lógica de Programação com JavaScript</strong> da <strong>Alura</strong>.
 </p>
 
 
@@ -58,11 +58,6 @@
 </p>
 
 
-## Deploy da Aplicação 
-
-🔗 Acesse online: [Jogo do Número Secreto](https://jogo-numero-secreto-hazel-alpha.vercel.app/)
-
-
 ## Acesso ao projeto
 
 No terminal, clone o projeto: 
@@ -70,6 +65,7 @@ No terminal, clone o projeto:
 ```
 git clone git@github.com:francinevsouza/jogo-numero-secreto.git
 ```
+
 
 ## Abrir e rodar o projeto
 
@@ -80,11 +76,15 @@ git clone git@github.com:francinevsouza/jogo-numero-secreto.git
 3. Você verá a interface do jogo. Basta inserir um número para tentar adivinhar!
 
 
+## Deploy da Aplicação 
+
+🔗 Acesse online: [Jogo do Número Secreto](https://jogo-numero-secreto-hazel-alpha.vercel.app/)
+
+
 ## Desenvolvedora
 
 | [<img src="https://avatars.githubusercontent.com/u/49910529?v=4" width=115><br><sub>Francine Souza</sub>](https://github.com/francinevsouza) |   
 | :---: |
-
 
 
 Copyright :copyright: 2025 - Jogo do Número Secreto Alura
